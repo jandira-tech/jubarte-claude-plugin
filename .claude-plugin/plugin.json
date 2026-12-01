@@ -1,0 +1,25 @@
+{
+  "name": "jubarte",
+  "displayName": "Jubarte",
+  "version": "0.21.0",
+  "description": "Read, edit, compare, validate and render Word .docx files, with every edit returned as a clean copy plus a tracked-changes redline that opens in Microsoft Word.",
+  "author": { "name": "Jandira Technologies, LLC", "url": "https://jubarte.pro" },
+  "homepage": "https://jubarte.pro",
+  "repository": "https://github.com/jandira-tech/jubarte-claude-plugin",
+  "license": "Apache-2.0",
+  "keywords": ["docx", "word", "redline", "track-changes", "legal"],
+  "userConfig": {
+    "root": {
+      "type": "directory",
+      "title": "Document folder",
+      "description": "Absolute folder Jubarte may read and write.",
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "jubarte": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/server.mjs", "--root", "${user_config.root}"]
+    }
+  }
+}
