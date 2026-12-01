@@ -537,9 +537,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jubarte-claude-plugin@workspace:.":
+"jubarte-claude-plugin-workspace@workspace:.":
   version: 0.0.0-use.local
-  resolution: "jubarte-claude-plugin@workspace:."
+  resolution: "jubarte-claude-plugin-workspace@workspace:."
+  languageName: unknown
+  linkType: soft
+
+"jubarte-claude-plugin@workspace:plugin":
+  version: 0.0.0-use.local
+  resolution: "jubarte-claude-plugin@workspace:plugin"
   dependencies:
     "@modelcontextprotocol/sdk": "npm:1.32.2"
     jubarte-wasm: "npm:0.21.0"
