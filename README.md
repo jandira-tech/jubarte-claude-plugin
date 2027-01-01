@@ -20,6 +20,8 @@ lockfile, so `plugin/package-lock.json` is generated from the same pins
 (`npm install --package-lock-only` in a copy of `plugin/package.json`), and
 both lockfiles resolve the same versions.
 
-Test locally: `claude --plugin-dir ./plugin` and `claude plugin validate ./plugin`.
+Test locally: `yarn test`, then `claude --plugin-dir ./plugin` and `claude plugin validate ./plugin`.
+`yarn test` checks that both lockfiles resolve a patched `hono` and that
+`node plugin/server.mjs` answers an MCP `initialize` request.
 
 Engine source: [jandira-tech/jubarte](https://github.com/jandira-tech/jubarte). Apache-2.0.
