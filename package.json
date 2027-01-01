@@ -2,6 +2,9 @@
   "name": "jubarte-claude-plugin-workspace",
   "private": true,
   "packageManager": "yarn@4.19.0",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
   "workspaces": [
     "plugin"
   ],
